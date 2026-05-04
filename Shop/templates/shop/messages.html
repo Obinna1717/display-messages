@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="messages" style="background-color: lightgray; padding: 20px; border-radius: 5px;">
+    <h2>Users Messages</h2>
+
+    {% if messages %}
+        <ul>
+            {% for message in messages %}
+                <li>
+                    <p><strong>Email:</strong> {{ message.email }}</p>
+                    <p><strong>Message:</strong> {{ message.message }}</p>
+                    <hr>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No messages to display.</p>
+    {% endif %}
+</div>
+
+{% endblock %}

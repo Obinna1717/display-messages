@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="contact-form">
+    <h2>Contact Us</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+        {% comment %} <div >
+            <label for="id_name">Name:</label>
+            <input type="text" id="id_name" name="name" maxlength="100" required placeholder="Your Name">
+        </div> {% endcomment %}
+
+        {% comment %} <br> {% endcomment %}
+{% comment %} 
+        <div>
+            <label for="id_email">Email Address:</label>
+            <input type="email" id="id_email" name="email" required placeholder="Your Email">
+        </div> {% endcomment %}
+
+        {% comment %} <br> {% endcomment %}
+{% comment %} 
+        <div>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" maxlength="500"  placeholder="Your Message"></textarea>
+        </div> {% endcomment %}
+
+        <br>
+
+        <button type="submit">SUBMIT HERE</button>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SwiftBuy</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static '/style.css' %}">
+</head>
+<body>
+   <nav class="navbar" style= "background-color: red; padding: 10px; position: fixed; top: 0; width: 100%; z-index: 100;">
+    <ul class="nav-links" style="display: flex; flex-direction: row; gap: 20px;">
+        <li><a href="{% url 'home' %}" style="color: white; text-decoration: none;">Home</a></li>
+        <li><a href="{% url 'contact' %}" style="color: white; text-decoration: none;">Contact Us</a></li>
+        <li><a href="{% url 'users_message' %}" style="color: white; text-decoration: none;">Users Messages</a></li>
+        <li><a href="/admin/" class="admin-btn" style="color: white; text-decoration: none;">Admin</a></li>
+    </ul>
+</nav>
+<br><br><br><br>
+
+    <header>
+        <h1 class="title" style="font-family: Arial, sans-serif; color: #333;">Welcome To SwiftBuy Store</h1>
+        <hr>
+    </header>
+
+    {% block content %}
+    {% endblock %}
+
+
+</body>
+</html>
